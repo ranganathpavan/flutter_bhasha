@@ -358,3 +358,4 @@ Call `BhashaController.reset()` in `setUp` to clear the singleton between tests.
 ## License
 
 MIT
+# flutter_bhasha
