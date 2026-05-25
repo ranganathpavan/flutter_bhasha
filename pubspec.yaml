@@ -1,0 +1,43 @@
+name: flutter_bhasha
+description: >-
+  A production-grade Flutter localization package with dynamic language
+  switching, JSON translations, RTL/LTR support, interpolation, fallback
+  language, persistent storage, and a clean developer API.
+version: 1.0.0
+homepage: https://github.com/ranganathpavanpotti/flutter_bhasha
+repository: https://github.com/ranganathpavanpotti/flutter_bhasha
+issue_tracker: https://github.com/ranganathpavanpotti/flutter_bhasha/issues
+
+topics:
+  - localization
+  - i18n
+  - l10n
+  - multilingual
+  - flutter
+
+environment:
+  sdk: ^3.0.0
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  provider: ^6.1.2
+  shared_preferences: ^2.3.2
+  intl: ^0.20.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  mockito: ^5.4.4
+  build_runner: ^2.4.9
+
+flutter:
+  assets:
+    - assets/translations/en.json
+    - assets/translations/te.json
+    - assets/translations/hi.json
+    - assets/translations/ar.json

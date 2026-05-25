@@ -1,0 +1,36 @@
+{
+  "hello": "नमस्ते",
+  "welcome": "स्वागत है, {name}!",
+  "goodbye": "अलविदा",
+  "yes": "हाँ",
+  "no": "नहीं",
+  "ok": "ठीक है",
+  "cancel": "रद्द करें",
+  "save": "सहेजें",
+  "delete": "हटाएं",
+  "loading": "लोड हो रहा है...",
+  "error": "कुछ गलत हो गया",
+  "retry": "फिर से प्रयास करें",
+  "language": "भाषा",
+  "settings": "सेटिंग्स",
+  "auth": {
+    "login": "लॉगिन",
+    "logout": "लॉगआउट",
+    "register": "पंजीकरण",
+    "email": "ईमेल",
+    "password": "पासवर्ड",
+    "forgot_password": "पासवर्ड भूल गए?",
+    "welcome_back": "वापस स्वागत है, {name}!"
+  },
+  "home": {
+    "title": "होम",
+    "greeting": "शुभ {timeOfDay}, {name}!",
+    "no_items": "कोई आइटम नहीं मिला"
+  },
+  "errors": {
+    "network": "नेटवर्क त्रुटि। कृपया अपना कनेक्शन जांचें।",
+    "server": "सर्वर त्रुटि। कृपया बाद में पुनः प्रयास करें।",
+    "not_found": "{item} नहीं मिला।",
+    "required_field": "{field} आवश्यक है।"
+  }
+}
