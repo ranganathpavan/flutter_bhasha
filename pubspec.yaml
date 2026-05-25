@@ -3,7 +3,7 @@ description: >-
   A production-grade Flutter localization package with dynamic language
   switching, JSON translations, RTL/LTR support, interpolation, fallback
   language, persistent storage, and a clean developer API.
-version: 1.0.0
+version: 1.0.1
 homepage: https://github.com/ranganathpavan/flutter_bhasha
 repository: https://github.com/ranganathpavan/flutter_bhasha
 issue_tracker: https://github.com/ranganathpavan/flutter_bhasha/issues

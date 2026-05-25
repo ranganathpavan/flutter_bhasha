@@ -1,3 +1,7 @@
+## 1.0.1
+
+* Fix: Added proper MIT LICENSE file.
+
 ## 1.0.0
 
 * Initial release.
