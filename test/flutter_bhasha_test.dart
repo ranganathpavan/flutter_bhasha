@@ -88,8 +88,8 @@ void main() {
   group('Interpolator', () {
     test('replaces single placeholder', () {
       expect(
-        Interpolator.interpolate('Hello, {name}!', {'name': 'Ravi'}),
-        'Hello, Ravi!',
+        Interpolator.interpolate('Hello, {name}!', {'name': 'Ranganath Pavan'}),
+        'Hello, Ranganath Pavan!',
       );
     });
 
@@ -211,8 +211,8 @@ void main() {
         languageCode: 'en',
         translations: {'welcome': 'Welcome, {name}!'},
       ));
-      expect(translator.translate('welcome', params: {'name': 'Ravi'}),
-          'Welcome, Ravi!');
+      expect(translator.translate('welcome', params: {'name': 'Ranganath Pavan'}),
+          'Welcome, Ranganath Pavan!');
     });
   });
 
@@ -288,8 +288,8 @@ void main() {
 
     test('translate interpolates params', () async {
       final ctrl = await buildController();
-      expect(ctrl.translate('welcome', params: {'name': 'Ravi'}),
-          'Welcome, Ravi!');
+      expect(ctrl.translate('welcome', params: {'name': 'Ranganath Pavan'}),
+          'Welcome, Ranganath Pavan!');
     });
 
     test('notifies listeners on locale change', () async {

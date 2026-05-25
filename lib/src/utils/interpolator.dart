@@ -1,7 +1,7 @@
 /// Replaces `{paramName}` placeholders inside a translated string.
 ///
 /// Example:
-///   interpolate("Welcome {name}!", {"name": "Ravi"}) → "Welcome Ravi!"
+///   interpolate("Welcome {name}!", {"name": "Ranganath Pavan"}) → "Welcome Ranganath Pavan!"
 class Interpolator {
   const Interpolator._();
 

@@ -6,7 +6,7 @@ import '../controller/bhasha_controller.dart';
 ///
 /// Usage:
 ///   context.tr("hello")
-///   context.tr("welcome", params: {"name": "Ravi"})
+///   context.tr("welcome", params: {"name": "Ranganath Pavan"})
 ///   context.setLocale(teLocale)
 extension BhashaContextExtension on BuildContext {
   /// Translates [key] using the active locale.
@@ -29,7 +29,7 @@ extension BhashaContextExtension on BuildContext {
 ///
 /// Usage:
 ///   "hello".tr()
-///   "welcome".tr(params: {"name": "Ravi"})
+///   "welcome".tr(params: {"name": "Ranganath Pavan"})
 extension BhashaStringExtension on String {
   String tr({Map<String, dynamic>? params}) =>
       BhashaController.instance.translate(this, params: params);

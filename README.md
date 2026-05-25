@@ -141,11 +141,11 @@ class MyApp extends StatelessWidget {
 ```dart
 // BuildContext extension
 Text(context.tr('hello'))
-Text(context.tr('welcome', params: {'name': 'Ravi'}))
+Text(context.tr('welcome', params: {'name': 'Ranganath Pavan'}))
 
 // String extension (no context needed)
 Text('hello'.tr())
-Text('welcome'.tr(params: {'name': 'Ravi'}))
+Text('welcome'.tr(params: {'name': 'Ranganath Pavan'}))
 ```
 
 ### 5. Switch language

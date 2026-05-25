@@ -120,7 +120,7 @@ class BhashaController extends ChangeNotifier {
   /// Translates [key] with optional named [params].
   ///
   /// Example:
-  ///   controller.translate("welcome", params: {"name": "Ravi"})
+  ///   controller.translate("welcome", params: {"name": "Ranganath Pavan"})
   String translate(String key, {Map<String, dynamic>? params}) =>
       _translator.translate(key, params: params);
 

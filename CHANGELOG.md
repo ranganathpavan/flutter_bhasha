@@ -1,3 +1,7 @@
+## 1.0.2
+
+* Updated example name references to Ranganath Pavan throughout docs and code.
+
 ## 1.0.1
 
 * Fix: Added proper MIT LICENSE file.
